@@ -1,0 +1,12 @@
+# Runtime dependencies. Version ranges only: pin exact versions with `pip freeze` / pip-tools for your deployment.
+Flask>=3.0,<4
+requests>=2.31,<3
+# Public Suffix List-aware domain parsing. The app falls back to a small built-in suffix table if this is
+# missing, but that fallback is NOT a full PSL - keep tldextract installed in production.
+tldextract>=5.1,<6
+# Optional speed-up for edit-distance (a pure-Python fallback is built in).
+rapidfuzz>=3.6,<4
+# Shared rate-limit storage; required only when REDIS_URL is set.
+redis>=5.0
+# Production WSGI server.
+gunicorn>=21.2

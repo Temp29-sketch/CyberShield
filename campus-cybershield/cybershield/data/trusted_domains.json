@@ -1,0 +1,19 @@
+{
+  "_comment": "Official domains. Add entries here, or set TRUSTED_DOMAINS_EXTRA=example.edu.ng,other.gov.ng for a quick add. 'domain' is the registrable domain (its subdomains are trusted automatically). brand_strings (6+ chars) are matched anywhere inside other domains; brand_tokens are matched only as whole hyphen-separated words, and only next to context words like portal/login/student, to limit false positives.",
+  "domains": [
+    {
+      "domain": "binghamuni.edu.ng",
+      "name": "Bingham University",
+      "kind": "university",
+      "brand_strings": ["binghamuni"],
+      "brand_tokens": ["bingham", "binghamuni"]
+    },
+    {
+      "domain": "jamb.gov.ng",
+      "name": "JAMB (Joint Admissions and Matriculation Board)",
+      "kind": "government",
+      "brand_strings": [],
+      "brand_tokens": ["jamb"]
+    }
+  ]
+}
